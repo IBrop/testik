@@ -1,1 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script>
+        // ===== МЕНЯТЬ ТОЛЬКО ЭТУ ССЫЛКУ =====
 
+        const REDIRECT_URL = "https://drive.google.com/drive/folders/18V7jGv6dfNleuWWVx2Rm8VVLFSmhuOax?usp=sharing";
+
+        // ====================================
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founders SMP — Модпак</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #57F287;
+            color: #18251c;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            background: #18251c;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #304a37;
+            transform: translateY(-2px);
+        }
+
+        .button:active {
+            transform: scale(0.98);
+        }
+
+        footer {
+            position: fixed;
+            bottom: 24px;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Founders SMP</h1>
+
+    <p>Перенаправляем вас на актуальную версию модпака...</p>
+
+    <p>
+        Если перенаправление не произошло автоматически,<br>
+        нажмите на кнопку ниже.
+    </p>
+
+    <a id="redirectButton" class="button">
+        Перейти к модпаку
+    </a>
+
+    <footer>Founders SMP © 2026</footer>
+
+    <script>
+        document.getElementById("redirectButton").href = REDIRECT_URL;
+
+        window.location.replace(REDIRECT_URL);
+    </script>
+
+</body>
+</html>
